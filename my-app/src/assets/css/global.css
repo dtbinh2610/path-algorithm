@@ -1,0 +1,17 @@
+#map {
+  height: 78vw;
+  position: relative;
+}
+.search-bar {
+  width: 100%;
+  position: absolute;
+  z-index: 1000;
+  margin-top: 5px;
+  left:10px
+}
+.leaflet-control-container{
+    position: absolute;
+    right: 52px;
+}
+input {
+}
